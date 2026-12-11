@@ -33,5 +33,4 @@ Open to freelance & contract work: Salesforce (LWC/Apex), Next.js, Node, AWS/GCP
 
 - Email — mahidak965@gmail.com (24h reply target)
 - LinkedIn — [kalpesh-mahida](https://www.linkedin.com/in/kalpesh-mahida-778103212)
-- Twitter/X — [@KalpeshMahida02](https://twitter.com/KalpeshMahida02)
 - Web — [buildifyapp.in](https://buildifyapp.in)
